@@ -23,4 +23,8 @@
 [run]
 omit =
     .tox/**
+    .idea/**
+    .venv/**
+    build/**
+    dist/**
     tests/**

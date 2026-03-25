@@ -37,13 +37,13 @@ with open(path.join(path.abspath(path.dirname(__file__)), 'README.md'),
 
 setup(
     name='smart-env',
-    version='1.0.6',
+    version='1.1.0',
     description='Smart Environment Wrapper Library',
     long_description=long_description,
     long_description_content_type='text/markdown',
     url='https://github.com/atcode-space/smart-env',
-    author='Oleksandr Sokolov',
-    author_email='volokolek@gmail.com',
+    author='ATCode Solutions inc.',
+    author_email='support@atcode.ca',
     classifiers=[
         'Development Status :: 5 - Production/Stable',
         'Intended Audience :: Developers',
@@ -58,6 +58,8 @@ setup(
         'Programming Language :: Python :: 3.9',
         'Programming Language :: Python :: 3.10',
         'Programming Language :: Python :: 3.11',
+        'Programming Language :: Python :: 3.12',
+        'Programming Language :: Python :: 3.13',
     ],
 
     keywords='env environ smartenv',
@@ -65,13 +67,13 @@ setup(
     python_requires=', '.join([
         '>=2.7.0',
         '!=3.0.*', '!=3.1.*', '!=3.2.*', '!=3.3.*', '!=3.4.*',
-        '<3.13'
+        '<3.14'
     ]),
     install_requires=[
         "six>=1.14.0",
     ],
 
     project_urls={
-        'Source': 'https://github.com/atcode-space/smart-env/',
+        'Source': 'https://github.com/atcode-solutions/smart-env/',
     },
 )
